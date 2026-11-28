@@ -1,4 +1,10 @@
 main:
+ - title: Environment-specific virtual head direction representation in the human anteroventral thalamus during memory-guided spatial orientation
+    authors: Pengcheng Lv#,<strong>Dong Chen#</strong>, ...,
+    conference_short: Current Biology
+    conference: Current Biology, 2026.
+    pdf:  https://doi.org/10.1016/j.cub.2026.09.087
+    notes: 第一个丘脑头朝向表征的信息
   - title: Coordinated hippocampal–entorhinal representations support human context-dependent spatial navigation
     authors: Pengcheng Lv#,<strong>Dong Chen#</strong>, ..., Liang Wang*
     conference_short: PLOS Biology
