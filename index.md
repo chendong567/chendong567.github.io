@@ -6,4 +6,5 @@ layout: homepage
 ## 招生与实习
 欢迎对认知地图、记忆脑机接口、认知计算建模、颅内脑电等方向感兴趣的**本科实习生**开展科研训练。同时也欢迎有意申请**科研助理**的同学联系我。
 请将个人简历、研究兴趣和可投入时间发送至：`chend@psych.ac.cn`。
+## 一些工作
 - {% include_relative _includes/publications.md %}
