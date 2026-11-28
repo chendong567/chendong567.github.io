@@ -1,61 +1,51 @@
 main:
   - title: Environment-specific virtual head direction representation in the human anteroventral thalamus during memory-guided spatial orientation
-    authors: Pengcheng Lv#,<strong>Dong Chen#</strong>, ...,
     conference_short: Current Biology
     conference: Current Biology, 2026.
     pdf: https://doi.org/10.1016/j.cub.2026.09.087
     image: ./assets/img/2026_hd.png
     notes: 丘脑有头朝向表征
   - title: Coordinated hippocampal–entorhinal representations support human context-dependent spatial navigation
-    authors: Pengcheng Lv#,<strong>Dong Chen#</strong>, ..., Liang Wang*
     conference_short: PLOS Biology
     conference: PLOS Biology, 2025.
     pdf: https://doi.org/10.1371/journal.pbio.3003398
     image: ./assets/img/2025_twomaze.png
     notes: 海马和皮层协同组合计算表征多重地图支持灵活的导航行为  
   - title: Grid codes underlie multiple cognitive maps in the human brain
-    authors: <strong>Dong Chen</strong>, Nikolai Axmacher, Liang Wang*
     conference_short: Progress in Neurobiology
     conference: Progress in Neurobiology, 2024.
     pdf: https://www.sciencedirect.com/science/article/abs/pii/S0301008224000054
     image: ./assets/img/2024_ProgressinNeurobiology_GridCodesUnderlie_Chen.png
     notes: 网格细胞一直吸引着心理学、神经科学和人工智能等领域研究者的关注。我们梳理了人类网格表征的实验和认知模型进展、临床转化和对人工智能的启发。  
   - title: Multi-scale goal distance representations in human hippocampus during virtual spatial navigation
-    authors: Jiali Liu#, <strong>Dong Chen#</strong>, ... ,  Nikolai Axmacher, Liang Wang*
     conference_short: Current Biology
     conference: Current Biology, 2023.
     pdf: https://www.cell.com/current-biology/fulltext/S0960-9822(23)00481-5
     image: ./assets/img/2023_CurrentBiology_MultiscaleGoalDistance_Liu.jpg
     notes: 随着迫近目标，海马theta活动逐渐减低。该效应在海马长轴上存在梯度差异并与神经时间常数有关。这表明将外部信息转化为时间动态是脑信息处理的一般法则。
   - title: Theta oscillations coordinate grid-like representations between ventromedial prefrontal and entorhinal cortex
-    authors: <strong>Dong Chen</strong>, Lukas Kunz, Pengcheng Lv, ... , Nikolai Axmacher, Liang Wang*
     conference_short: Science Advances
     conference: Science Advances, 2021.
     pdf: https://www.science.org/doi/full/10.1126/sciadv.abj0200
     image: ./assets/img/2021_ScienceAdvances_ThetaOscillationsCoordinate_Chen.jpg
     notes: 和鼠不同，人类网格细胞还存在于前额叶皮层。本研究首次从跨脑区视角研究了大脑分布式网格的协同机制，发现额叶-内嗅环路的theta振荡同步性与网格表征强关联。
   - title: Hexadirectional modulation of theta power in human entorhinal cortex during spatial navigation
-    authors: <strong>Dong Chen#</strong>, Lukas Kunz#, ..., Nikolai Axmacher*, Liang Wang*
     conference_short: Current Biology
     conference: Current Biology, 2018.
     pdf: https://www.sciencedirect.com/science/article/pii/S0960982218311138
     image: ./assets/img/2018_cb.png
-    notes: 本研究首次发现了人类网格细胞的神经振荡特征，发现内嗅的theta振荡受到运动方向的六周期调制。
-    
+    notes: 本研究首次发现了人类网格细胞的神经振荡特征，发现内嗅的theta振荡受到运动方向的六周期调制。   
   - title: Context‐dependent Grid‐like Representations of Theta Power in Human Entorhinal Cortex
-    authors: Pengcheng Lv#,<strong>Dong Chen#</strong>, ..., Liang Wang*
     conference_short: Neurosci. Bull.
     conference: Neuroscience Bulletin, 2024.
     pdf: https://link.springer.com/article/10.1007/s12264-024-01271-6
     notes: 我们设计了一个包含多种线索的环境和路径整合任务，发现theta-网格被近端线索破坏，这可能和被试导航策略的改变有关。
   - title: Theta oscillations between the ventromedial prefrontal cortex and amygdala support dynamic representations of threat and safety
-    authors: Pinpin Lu#, <strong>Dong Chen#</strong>, ..., Liang Wang*
     conference_short: NeuroImage
     conference: NeuroImage, 2025.
     pdf: https://www.sciencedirect.com/science/article/pii/S1053811925001661   
     notes: 我们发现腹侧额叶和杏仁核的theta振荡动态表征恐惧记忆。
   - title: Electrophysiological signatures underlying variability in human memory consolidation
-    authors: Wei Duan#, Z Xu#, <strong>Dong Chen</strong>, ..., Liang Wang*
     conference_short:  Nature Communications
     conference: Nature Communications, 2025.
     pdf: https://www.nature.com/articles/s41467-025-57766-x   
