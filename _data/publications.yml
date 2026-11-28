@@ -3,7 +3,8 @@ main:
     authors: Pengcheng Lv#,<strong>Dong Chen#</strong>, ...,
     conference_short: Current Biology
     conference: Current Biology, 2026.
-    pdf:  https://doi.org/10.1016/j.cub.2026.09.087
+    pdf: https://doi.org/10.1016/j.cub.2026.09.087
+    image: ./assets/img/2026_hd.png
     notes: 丘脑有头朝向表征
   - title: Coordinated hippocampal–entorhinal representations support human context-dependent spatial navigation
     authors: Pengcheng Lv#,<strong>Dong Chen#</strong>, ..., Liang Wang*
