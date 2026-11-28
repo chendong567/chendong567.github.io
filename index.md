@@ -9,6 +9,3 @@ layout: homepage
 欢迎对认知地图、记忆脑机接口、认知计算建模、颅内脑电等方向感兴趣的**本科实习生**开展科研训练。同时也欢迎有意申请**科研助理**的同学联系我。
 请将个人简历、研究兴趣和可投入时间发送至：`chend@psych.ac.cn`。
 - {% include_relative _includes/publications.md %}
-## 联系地址
-**Address**: [16 Lincui Road, Chaoyang District, Beijing, China, 100101](https://www.google.com/maps/place/Institute+of+Psychology+Cas/@40.0046291,116.3732612,17z/data=!4m14!1m7!3m6!1s0x35f054f81da40f67:0xb93dec1d204334a6!2z5Lit5Zu956eR5a2m6Zmi5b-D55CG56CU56m25omA!8m2!3d40.0020034!4d116.3731217!16s%2Fg%2F11fy_qfk5t!3m5!1s0x35f054f93a7e705d:0x8d57d71071cee2e4!8m2!3d40.0052991!4d116.376026!16s%2Fg%2F1wcxb7r_?hl=en&entry=ttu&g_ep=EgoyMDI0MDkxMS4wIKXMDSoASAFQAw%3D%3D)
-<br />
