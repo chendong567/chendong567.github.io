@@ -4,7 +4,7 @@ main:
     conference: Current Biology, 2026.
     pdf: https://doi.org/10.1016/j.cub.2026.09.087
     image: ./assets/img/2026_hd.png
-    notes: 丘脑有头朝向表征
+    notes: 本研究首次发现了人类丘脑头朝向信号的神经振荡特征。
   - title: Coordinated hippocampal–entorhinal representations support human context-dependent spatial navigation
     conference_short: PLOS Biology
     conference: PLOS Biology, 2025.
@@ -22,7 +22,7 @@ main:
     conference: Current Biology, 2023.
     pdf: https://www.cell.com/current-biology/fulltext/S0960-9822(23)00481-5
     image: ./assets/img/2023_CurrentBiology_MultiscaleGoalDistance_Liu.jpg
-    notes: 随着迫近目标，海马theta活动逐渐减低。该效应在海马长轴上存在梯度差异并与神经时间常数有关。这表明将外部信息转化为时间动态是脑信息处理的一般法则。
+    notes: 追踪目标是成功导航的关键要素之一。我们发现随着迫近目标，海马theta活动逐渐减低，并且该效应在海马长轴上存在梯度差异。
   - title: Theta oscillations coordinate grid-like representations between ventromedial prefrontal and entorhinal cortex
     conference_short: Science Advances
     conference: Science Advances, 2021.
